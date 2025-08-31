@@ -1,0 +1,43 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Nata Sans", sans-serif;
+}
+
+.hero-section {
+  margin-top: 24px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  align-items: center;
+  justify-content: center;
+}
+
+.img-box {
+  display: flex;
+  flex-direction: column;
+  justify-self: center;
+}
+
+.text-box {
+  font-size: 32px;
+}
+
+.img-box {
+  height: 80%;
+}
+
+.cust-btn {
+  padding: 8px 12px;
+  border: none;
+  background-color: #777;
+  border-radius: 3px;
+}
+
+.cust-btn:hover {
+  opacity: 0.8;
+}
+
+.cust-btn-log {
+  background-color: #e46871;
+}

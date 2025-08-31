@@ -1,0 +1,119 @@
+/* Father container */
+.father {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #121212;
+  gap: 4rem;
+  flex-wrap: wrap;
+  padding: 2rem;
+  color: #f1f1f1;
+}
+
+/* Form container */
+.form {
+  min-width: 32rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.8rem;
+  background-color: #1e1e1e;
+  padding: 2.5rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.7);
+}
+
+/* Buttons for switching login/signup */
+.snack-bar {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.active,
+.inactive {
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  border: none;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.active {
+  background-color: #e46871;
+  color: #fff;
+}
+
+.inactive {
+  background-color: transparent;
+  color: #f1f1f1;
+  border: 1px solid #444;
+}
+
+.active:hover {
+  background-color: #d1535d;
+}
+
+.inactive:hover {
+  background-color: #2c2c2c;
+}
+
+/* Input fields */
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.field label {
+  font-weight: 600;
+}
+
+.field input {
+  padding: 0.6rem 0.8rem;
+  border-radius: 8px;
+  border: none;
+  background-color: #2c2c2c;
+  color: #f1f1f1;
+}
+
+.field input::placeholder {
+  color: #aaa;
+}
+
+/* Form submit button */
+.form .btn {
+  margin-top: 1rem;
+  padding: 0.7rem 1rem;
+  border-radius: 8px;
+  border: none;
+  background-color: #e46871;
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.form .btn:hover {
+  background-color: #d1535d;
+}
+
+/* Authentication illustration */
+.father img {
+  max-width: 400px;
+  width: 100%;
+  border-radius: 12px;
+  /* box-shadow: 0 8px 20px rgba(0, 0, 0, 0.7); */
+}
+
+/* Responsive adjustments */
+@media (max-width: 900px) {
+  .father {
+    flex-direction: column;
+    gap: 2rem;
+  }
+  .form {
+    min-width: 100%;
+  }
+}
